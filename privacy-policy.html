@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidade - Space GSD</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #0a0a1a;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #111122;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(100, 100, 255, 0.15);
+            border: 1px solid #2a2a4a;
+        }
+
+        h1 {
+            color: #a0c4ff;
+            text-align: center;
+            border-bottom: 2px solid #2a2a4a;
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #7eb8ff;
+            margin-top: 30px;
+            border-bottom: 1px solid #2a2a4a;
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            color: #7eb8ff;
+            margin-top: 20px;
+        }
+
+        .effective-date {
+            text-align: center;
+            color: #8888aa;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            padding-left: 10px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #ccccdd;
+        }
+
+        p {
+            text-align: justify;
+            color: #ccccdd;
+        }
+
+        strong {
+            color: #a0c4ff;
+        }
+
+        .contact-info {
+            background-color: #1a1a2e;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 20px;
+            border-left: 5px solid #4466ff;
+        }
+
+        .contact-info p {
+            margin: 5px 0;
+        }
+
+        a {
+            color: #4499ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>🚀 Política de Privacidade</h1>
+        <p class="effective-date">
+            <strong>Aplicativo:</strong> Space GSD<br>
+            <strong>Data de vigência:</strong> 14 de março de 2026
+        </p>
+
+        <h2>1. Introdução</h2>
+        <p>Bem-vindo ao <strong>Space GSD</strong>, um jogo arcade de nave espacial para Android desenvolvido de forma independente por Gean de Oliveira ("eu", "meu"). Esta Política de Privacidade descreve como o aplicativo trata as informações dos usuários.</p>
+        <p>Ao utilizar o Space GSD, você concorda com os termos descritos nesta política.</p>
+
+        <h2>2. Informações que Coletamos</h2>
+        <p>O Space GSD foi desenvolvido com foco máximo na privacidade do usuário. <strong>Não coletamos, armazenamos nem transmitimos dados pessoais para servidores externos.</strong> Todas as informações são armazenadas exclusivamente no dispositivo do próprio usuário.</p>
+
+        <h3>a) Dados armazenados localmente no dispositivo</h3>
+        <ul>
+            <li><strong>Preferências do jogo:</strong> Configurações como ativar/desativar notificações, salvas no armazenamento interno do dispositivo (AsyncStorage).</li>
+            <li><strong>Horário da última sessão:</strong> Usado para agendar notificações de lembrete ("volte a jogar"). Não é enviado a nenhum servidor.</li>
+        </ul>
+
+        <h3>b) Dados que NÃO coletamos</h3>
+        <ul>
+            <li>Nome, e-mail ou qualquer dado de identificação pessoal.</li>
+            <li>Localização geográfica.</li>
+            <li>Contatos ou arquivos do dispositivo.</li>
+            <li>Dados de pagamento (o jogo é gratuito e sem compras).</li>
+            <li>Dados de uso enviados a servidores externos ou terceiros.</li>
+        </ul>
+
+        <h2>3. Permissões Utilizadas</h2>
+        <p>O aplicativo solicita as seguintes permissões no Android:</p>
+        <ul>
+            <li><strong>INTERNET:</strong> Necessária pelo framework React Native. O jogo não faz conexões de rede ativas durante o uso.</li>
+            <li><strong>VIBRATE:</strong> Para feedback tátil em eventos do jogo (colisões, game over).</li>
+            <li><strong>MODIFY_AUDIO_SETTINGS:</strong> Para gerenciar o volume dos efeitos sonoros e música do jogo.</li>
+            <li><strong>SCHEDULE_EXACT_ALARM:</strong> Para agendar notificações locais de lembrete ("Piloto, sua nave precisa de você!") após 1 hora sem jogar. Nenhuma notificação é enviada remotamente.</li>
+            <li><strong>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS:</strong> Solicitada opcionalmente para que o app possa entregar notificações locais de forma mais confiável em dispositivos com otimização de bateria agressiva.</li>
+        </ul>
+
+        <h2>4. Notificações Locais</h2>
+        <p>O Space GSD pode enviar <strong>notificações locais</strong> (geradas pelo próprio dispositivo, sem servidores) para lembrar o usuário de voltar a jogar após 1 hora de inatividade. Essas notificações:</p>
+        <ul>
+            <li>São geradas e exibidas inteiramente no seu dispositivo.</li>
+            <li>Não envolvem servidores externos ou serviços de push notification.</li>
+            <li>Podem ser desativadas a qualquer momento nas configurações do jogo ou nas configurações de notificações do Android.</li>
+        </ul>
+
+        <h2>5. Compartilhamento de Dados</h2>
+        <p><strong>Não vendemos, compartilhamos nem transferimos nenhum dado para terceiros.</strong> O Space GSD não integra SDKs de publicidade, analytics ou rastreamento de terceiros.</p>
+
+        <h2>6. Segurança</h2>
+        <p>Como todos os dados são armazenados apenas localmente no seu dispositivo e nenhuma informação pessoal é coletada, o risco de exposição é mínimo. A segurança dos dados locais depende das configurações de segurança do seu próprio dispositivo Android.</p>
+
+        <h2>7. Privacidade Infantil</h2>
+        <p>O Space GSD é um jogo arcade classificado para todas as idades. Não coletamos intencionalmente dados de menores de 13 anos. Como não há coleta de dados pessoais de nenhum usuário, não há risco específico para crianças.</p>
+
+        <h2>8. Alterações a Esta Política</h2>
+        <p>Podemos atualizar esta Política de Privacidade periodicamente. Qualquer alteração será publicada nesta mesma página com nova data de vigência. Recomendamos que você a consulte ocasionalmente.</p>
+
+        <h2>9. Contato</h2>
+        <p>Se você tiver dúvidas sobre esta Política de Privacidade, entre em contato:</p>
+        <div class="contact-info">
+            <p><strong>Desenvolvedor:</strong> Gean de Oliveira</p>
+            <p><strong>Email:</strong> <a href="mailto:geansnswatch@gmail.com">geansnswatch@gmail.com</a></p>
+            <p><strong>Endereço:</strong> Rua Sao Joao, Pista, N77 - Rio Branco, Acre, Brasil</p>
+            <p><strong>Aplicativo:</strong> Space GSD — Jogo Arcade Android</p>
+        </div>
+    </div>
+
+</body>
+</html>
